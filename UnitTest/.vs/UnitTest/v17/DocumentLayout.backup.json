@@ -1,18 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\frank.io\\source\\repos\\UnitTest\\",
+  "WorkspaceRootPath": "C:\\Users\\frank.io\\source\\repos\\LearningTesting\\UnitTest\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1B116994-DE27-425A-B42E-0253CF8845A4}|UnitTest\\UnitTest.csproj|c:\\users\\frank.io\\source\\repos\\unittest\\unittest\\test\\dummyfunctiontest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B116994-DE27-425A-B42E-0253CF8845A4}|UnitTest\\UnitTest.csproj|solutionrelative:unittest\\test\\dummyfunctiontest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C40E0FD7-AB03-42D2-8757-9B1CAAE3E6F2}|NetworkUtility.Test\\NetworkUtility.Test.csproj|c:\\users\\frank.io\\source\\repos\\learningtesting\\unittest\\networkutility.test\\utilitiestest\\networkservicestest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C40E0FD7-AB03-42D2-8757-9B1CAAE3E6F2}|NetworkUtility.Test\\NetworkUtility.Test.csproj|solutionrelative:networkutility.test\\utilitiestest\\networkservicestest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1B116994-DE27-425A-B42E-0253CF8845A4}|UnitTest\\UnitTest.csproj|c:\\users\\frank.io\\source\\repos\\unittest\\unittest\\dummyfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B116994-DE27-425A-B42E-0253CF8845A4}|UnitTest\\UnitTest.csproj|solutionrelative:unittest\\dummyfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1B116994-DE27-425A-B42E-0253CF8845A4}|UnitTest\\UnitTest.csproj|c:\\users\\frank.io\\source\\repos\\unittest\\unittest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B116994-DE27-425A-B42E-0253CF8845A4}|UnitTest\\UnitTest.csproj|solutionrelative:unittest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A86B64EF-1AAF-489D-A60F-6F2952323D29}|NetworkUtility\\NetworkUtility.csproj|c:\\users\\frank.io\\source\\repos\\learningtesting\\unittest\\networkutility\\utilities\\networkservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86B64EF-1AAF-489D-A60F-6F2952323D29}|NetworkUtility\\NetworkUtility.csproj|solutionrelative:networkutility\\utilities\\networkservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,40 +27,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "DummyFunctionTest.cs",
-              "DocumentMoniker": "C:\\Users\\frank.io\\source\\repos\\UnitTest\\UnitTest\\Test\\DummyFunctionTest.cs",
-              "RelativeDocumentMoniker": "UnitTest\\Test\\DummyFunctionTest.cs",
-              "ToolTip": "C:\\Users\\frank.io\\source\\repos\\UnitTest\\UnitTest\\Test\\DummyFunctionTest.cs",
-              "RelativeToolTip": "UnitTest\\Test\\DummyFunctionTest.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAADwvx8AAAAAAAAAAAAAAA==",
+              "Title": "NetworkServicesTest.cs",
+              "DocumentMoniker": "C:\\Users\\frank.io\\source\\repos\\LearningTesting\\UnitTest\\NetworkUtility.Test\\UtilitiesTest\\NetworkServicesTest.cs",
+              "RelativeDocumentMoniker": "NetworkUtility.Test\\UtilitiesTest\\NetworkServicesTest.cs",
+              "ToolTip": "C:\\Users\\frank.io\\source\\repos\\LearningTesting\\UnitTest\\NetworkUtility.Test\\UtilitiesTest\\NetworkServicesTest.cs",
+              "RelativeToolTip": "NetworkUtility.Test\\UtilitiesTest\\NetworkServicesTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-05T11:49:49.046Z",
+              "WhenOpened": "2026-01-05T12:58:48.808Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "DummyFunction.cs",
-              "DocumentMoniker": "C:\\Users\\frank.io\\source\\repos\\UnitTest\\UnitTest\\DummyFunction.cs",
-              "RelativeDocumentMoniker": "UnitTest\\DummyFunction.cs",
-              "ToolTip": "C:\\Users\\frank.io\\source\\repos\\UnitTest\\UnitTest\\DummyFunction.cs",
-              "RelativeToolTip": "UnitTest\\DummyFunction.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Title": "NetworkServices.cs",
+              "DocumentMoniker": "C:\\Users\\frank.io\\source\\repos\\LearningTesting\\UnitTest\\NetworkUtility\\Utilities\\NetworkServices.cs",
+              "RelativeDocumentMoniker": "NetworkUtility\\Utilities\\NetworkServices.cs",
+              "ToolTip": "C:\\Users\\frank.io\\source\\repos\\LearningTesting\\UnitTest\\NetworkUtility\\Utilities\\NetworkServices.cs",
+              "RelativeToolTip": "NetworkUtility\\Utilities\\NetworkServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-05T11:18:11.706Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\frank.io\\source\\repos\\UnitTest\\UnitTest\\Program.cs",
-              "RelativeDocumentMoniker": "UnitTest\\Program.cs",
-              "ToolTip": "C:\\Users\\frank.io\\source\\repos\\UnitTest\\UnitTest\\Program.cs",
-              "RelativeToolTip": "UnitTest\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-05T10:52:59.874Z",
+              "WhenOpened": "2026-01-05T12:57:06.558Z",
               "EditorCaption": ""
             }
           ]
