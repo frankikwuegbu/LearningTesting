@@ -9,6 +9,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{A86B64EF-1AAF-489D-A60F-6F2952323D29}|NetworkUtility\\NetworkUtility.csproj|c:\\users\\frank.io\\source\\repos\\learningtesting\\unittest\\networkutility\\utilities\\networkservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A86B64EF-1AAF-489D-A60F-6F2952323D29}|NetworkUtility\\NetworkUtility.csproj|solutionrelative:networkutility\\utilities\\networkservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86B64EF-1AAF-489D-A60F-6F2952323D29}|NetworkUtility\\NetworkUtility.csproj|c:\\users\\frank.io\\source\\repos\\learningtesting\\unittest\\networkutility\\utilities\\ipheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86B64EF-1AAF-489D-A60F-6F2952323D29}|NetworkUtility\\NetworkUtility.csproj|solutionrelative:networkutility\\utilities\\ipheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,11 +22,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IpHeader.cs",
+              "DocumentMoniker": "C:\\Users\\frank.io\\source\\repos\\LearningTesting\\UnitTest\\NetworkUtility\\Utilities\\IpHeader.cs",
+              "RelativeDocumentMoniker": "NetworkUtility\\Utilities\\IpHeader.cs",
+              "ToolTip": "C:\\Users\\frank.io\\source\\repos\\LearningTesting\\UnitTest\\NetworkUtility\\Utilities\\IpHeader.cs",
+              "RelativeToolTip": "NetworkUtility\\Utilities\\IpHeader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T08:19:48.342Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -32,7 +49,7 @@
               "RelativeDocumentMoniker": "NetworkUtility.Test\\UtilitiesTest\\NetworkServicesTest.cs",
               "ToolTip": "C:\\Users\\frank.io\\source\\repos\\LearningTesting\\UnitTest\\NetworkUtility.Test\\UtilitiesTest\\NetworkServicesTest.cs",
               "RelativeToolTip": "NetworkUtility.Test\\UtilitiesTest\\NetworkServicesTest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA3AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-05T12:58:48.808Z",
               "EditorCaption": ""
@@ -45,7 +62,7 @@
               "RelativeDocumentMoniker": "NetworkUtility\\Utilities\\NetworkServices.cs",
               "ToolTip": "C:\\Users\\frank.io\\source\\repos\\LearningTesting\\UnitTest\\NetworkUtility\\Utilities\\NetworkServices.cs",
               "RelativeToolTip": "NetworkUtility\\Utilities\\NetworkServices.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwDYAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-05T12:57:06.558Z",
               "EditorCaption": ""

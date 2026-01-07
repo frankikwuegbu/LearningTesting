@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NetworkUtility.Test")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+29390bb972d14999b9507dc368fd52e9b68f072e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+95d3fae69cdc1974ebbf9ee19c992396a0b50219")]
 [assembly: System.Reflection.AssemblyProductAttribute("NetworkUtility.Test")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NetworkUtility.Test")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
